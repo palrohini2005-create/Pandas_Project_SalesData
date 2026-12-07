@@ -1,0 +1,13 @@
+﻿ProductID,ProductName,Category,Price,Stock
+201,Laptop,Electronics,55000,10
+202,Mouse,Accessories,800,50
+203,Keyboard,Accessories,1500,30
+204,Monitor,Electronics,12000,15
+205,Headphones,Accessories,2500,40
+206,Smartphone,Electronics,30000,20
+207,Tablet,Electronics,18000,12
+208,Charger,Accessories,600,60
+209,Smartwatch,Electronics,5000,25
+210,USB Cable,Accessories,300,100
+211,Speaker,Electronics,3500,18
+212,Webcam,Accessories,2200,22
