@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Pandas Mini Project: Sales Data Analysis
 
 About the Project
@@ -48,3 +49,7 @@ top_3.csv: Top three products based on the analysis performed.
 Learning Outcomes:
 
 Through this project, I practised using Pandas for data cleaning, transformation, aggregation, merging, and analysing structured datasets to generate useful business insights.
+=======
+# Pandas_Project_SalesData
+Sales Data Analysis using Python Pandas
+>>>>>>> 068d2cf52193367d08fbbe2586b9b481d3b1adbd
